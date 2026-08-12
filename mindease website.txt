@@ -1,0 +1,35 @@
+mindease/
+│
+├── index.php
+├── login.php
+├── register.php
+├── logout.php
+│
+├── dashboard.php
+├── mood.php
+├── journal.php
+├── assessment.php
+├── meditation.php
+├── habits.php
+├── water.php
+├── quotes.php
+├── chatbot.php
+├── reports.php
+│
+├── admin/
+│   ├── dashboard.php
+│   ├── users.php
+│   └── feedback.php
+│
+├── config/
+│   └── database.php
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   └── script.js
+│
+└── assets/
+    ├── images/
+    └── icons/
